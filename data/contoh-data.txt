@@ -1,0 +1,8 @@
+# Data Contoh Simulasi Kartu KRL
+# Format: ID_Kartu|Nama_Pemilik|Saldo|Total_TopUp
+1005|Samsudin Sumandi|4000|50000
+1002|Lucia|28000|100000
+1008|Dimas|12000|75000
+1001|Nadia|45000|150000
+1006|Bagas|0|40000
+1004|Deski|19500|80000
